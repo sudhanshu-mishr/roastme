@@ -2,146 +2,158 @@ import type {Tag} from './questions';
 export const battleBars:Record<Tag,[string[],string[]]>={
   "list": [
     [
-      "You write ten tasks, then tick off none,\nYour fucking checklist works harder than you've ever done.",
-      "Your planner looks slick, your progress looks dead,\nYou put all the damn effort in the title instead.",
-      "New notebook, new pen, same shit on the page,\nYour to-do list is a script that never hits the stage."
+      "You bought a planner to get your shit together.\nIt's now a professionally bound collection of lies.",
+      "You ticked 'make a to-do list' off your to-do list.\nThat's like wiping your ass with a diploma and calling it a degree.",
+      "Your checklist is a hostage note written by your own ambition.\nNot a single task has been released on time."
     ],
     [
-      "You bullet-point bullshit like it's part of the grind,\nThe only thing you finish is the border design.",
-      "Your fucking checklist got a spin-off and a show,\nThree years of coming soon with no episode to show.",
-      "You dress up delay in a color-coded suit,\nAll that damn paperwork and not a single fruit."
+      "Your to-do list is fan fiction about a version of you that gives a fuck.\nEven the fucking author abandoned the series.",
+      "If your plans had a mother and father, they'd both demand a paternity test.\nNobody wants credit for that unfinished mess.",
+      "You put a date next to a task, then let the bastard expire.\nYour notebook's less a planner, more a dumpster fire.",
+      "You highlight shit in six colors like a crime scene detective.\nThe victim is productivity, and the suspect is fucking obvious."
     ]
   ],
   "night": [
     [
-      "Three in the morning, suddenly you're on track,\nSun comes up and your whole damn workflow goes black.",
-      "You call it a grind when the clock hits two,\nThe entire fucking afternoon was available to you.",
-      "Midnight motivation, daylight on mute,\nYour calendar's a mess in a productivity suit."
+      "You call 3 AM your productive era.\nThat's a missed deadline wearing sunglasses after dark.",
+      "You had sixteen hours and chose the witching hour.\nEven the damn ghosts are asking you to manage your time.",
+      "Midnight hits and suddenly you're a visionary.\nWhere the fuck was that vision during normal business hours?"
     ],
     [
-      "You clock in at three like the moon sent a memo,\nWasted the whole damn day, now you're rushing the demo.",
-      "You wait till the stars align to get shit done,\nThen call it a workflow when you're racing the sun.",
-      "Midnight's your office, sunrise your defeat,\nYour fucking schedule can't even stay on beat."
+      "You wait till 3 AM to do a ten-minute task.\nEven the fucking loading screen has better time management.",
+      "You call it the night shift like there's a shift to defend.\nIt's just daylight procrastination with a different font at the end.",
+      "Your productivity only comes out at night like a cheap horror flick.\nThe terrifying part is the amount of shit you didn't finish.",
+      "If midnight is your peak, noon must be a deleted scene.\nYour whole damn schedule runs on caffeine and a broken routine."
     ]
   ],
   "delay": [
     [
-      "You say you'll start soon, that's a hell of a joke,\nYour deadline showed up and your promises broke.",
-      "You put shit off like it's part of the plan,\nThen sprint at the finish like a one-person scam.",
-      "Tomorrow, tomorrow, that's all that you say,\nYour fucking tasks are still waiting from yesterday."
+      "You don't miss deadlines; you make them disappear.\nCongratulations, Houdini, the fucking work is still here.",
+      "Your excuses come faster than your actual work.\nIf bullshit counted as progress, you'd be Employee of the Month.",
+      "You said 'I'll do it later' so many times the phrase needs royalties.\nThe only thing you're consistently producing is a sequel."
     ],
     [
-      "You put shit off till the deadline screams,\nThen act like chaos is the secret to your dreams.",
-      "Your unfinished projects could fill a damn shelf,\nThe biggest obstacle is the deal you made with yourself.",
-      "Fuck a countdown, you wait till the clock hits zero,\nThen do half the job and call yourself a hero."
+      "You put the 'pro' in procrastination, the 'duct' in productivity.\nBecause the only thing holding your shit together is duct tape.",
+      "Your deadline passed, got married, and started a fictional family.\nYou're still telling task number one you'll be there in five minutes.",
+      "You treat deadlines like terms and conditions: ignore the whole fucking thing.\nThen act surprised when the consequences start to ring.",
+      "Your work ethic is a fake progress bar stuck at one percent.\nAll that spinning bullshit and not a single file sent."
     ]
   ],
   "done": [
     [
-      "You finish every task, yeah, what a damn flex,\nBet you tick off 'relax' before scheduling what's next.",
-      "You beat the deadline, no bullshit in sight,\nThen organise the free time you earned for the night.",
-      "You get shit done, there's no dirt on the slate,\nExcept you made being early a competitive trait."
+      "You get everything done and still schedule a break from scheduling.\nYour calendar is one spreadsheet away from declaring itself a country.",
+      "You completed the damn task early just to find another.\nEven a vacuum cleaner knows when to stop sucking up chores.",
+      "You color-code your free time like a fucking traffic controller.\nRelaxation shouldn't require clearance from headquarters."
     ],
     [
-      "You finish at noon, then schedule having fun,\nEven your fucking breaks have a list to get done.",
-      "You cleared every task and still looked for a chore,\nYour checklist said 'finished' and you asked it for more.",
-      "You get shit done, congratulations, great,\nNow quit making a hobby out of beating the date."
+      "You finished the work, then turned relaxing into another KPI.\nCongratulations, you invented a corporate meeting with a couch.",
+      "You tick off every box like the checklist owes you an apology.\nYour idea of spontaneous fun is a surprise calendar invite.",
+      "Your routine is so optimized it filed a complaint against weekends.\nEven your fucking leisure time has performance reviews.",
+      "You got shit done, then made it your entire personality for the afternoon.\nThe task is complete; the victory speech is still buffering."
     ]
   ],
   "think": [
     [
-      "You need twelve damn reasons to pick what to eat,\nBy the time you've decided, the menu's obsolete.",
-      "A simple yes or no turns into a debate,\nYou overthink the fucking door before walking through the gate.",
-      "You research the research, then check it twice,\nIt's a damn cup of tea, not a roll of the dice."
+      "You turn a yes-or-no question into a fucking Netflix documentary.\nBy episode eight, the question has moved on.",
+      "You need a risk assessment to pick a sandwich.\nThe bread has expired while you were consulting the committee.",
+      "You think outside the box, inside the box, under the box.\nMeanwhile the actual task is wondering why the fuck you bought a box."
     ],
     [
-      "You turn a tiny choice into a courtroom case,\nThen debate the damn verdict till you've lost your place.",
-      "You made a fucking flowchart for choosing a snack,\nNow you've got sixteen branches and no way back.",
-      "You ask what if, then what if the what if is wrong,\nThe decision took a second; your damn remix took all day long."
+      "You overthink a coin toss until the coin requests legal counsel.\nTwo possible outcomes and you somehow found fucking seventeen.",
+      "Your decision process has more plot holes than a bootleg superhero movie.\nThe sequel is called 'What If I Should Have Picked the Other One?'",
+      "You wrote a thesis on whether to make a damn choice.\nEven the footnotes are telling you to shut up and decide.",
+      "You could turn choosing a sock into a United Nations emergency session.\nAll that fucking diplomacy and you're still standing at the drawer."
     ]
   ],
   "scroll": [
     [
-      "One more clip, then a hundred more follow,\nYou spent the whole damn evening on a promise that's hollow.",
-      "You open the feed for a five-minute break,\nThree hours later, what a fucking mistake.",
-      "You scroll through advice about taking control,\nThen lose another hour to the same damn scroll."
+      "Your five-minute break just became a geological era.\nScientists will find your unfinished task in a layer of TikToks.",
+      "You watch productivity videos like they're a substitute for productivity.\nThat's like watching a toilet flush and claiming you cleaned the bathroom.",
+      "Your feed has better attendance than your fucking commitments.\nThe algorithm says jump and you say 'one more reel'."
     ],
     [
-      "Your five-minute break has a fucking extended cut,\nYou swore you'd stop scrolling, but that app never shut.",
-      "You watched ten clips on how to make time,\nThen burned the whole damn afternoon on the next in line.",
-      "You scroll like the feed's got the keys to the game,\nIt's the same damn clip with a different account name."
+      "You watched a reel about discipline, saved it, and kept scrolling.\nThat's the digital equivalent of buying soap and bathing in bullshit.",
+      "Your screen-time report isn't a statistic; it's a fucking crime scene.\nThe motive was boredom, the weapon was autoplay.",
+      "You went online to take a five-minute shit.\nThree hours later the toilet's seen more commitment than your project.",
+      "Your algorithm knows exactly how to waste your afternoon.\nEven the fucking skip button has more ambition than that routine."
     ]
   ],
   "advice": [
     [
-      "You give great advice, then ignore your own guide,\nYour fucking tutorial has a loophole inside.",
-      "You preach discipline like it's your favorite song,\nThen do the exact damn thing you said was wrong.",
-      "You coach the whole squad on getting shit done,\nYour own little projects are still on chapter one."
+      "Your advice is a TED Talk delivered from the scene of its own failure.\nThe demonstration is missing, but the bullshit is in HD.",
+      "You hand out life hacks like a mechanic whose car won't start.\nFix the fucking engine before selling the manual.",
+      "You give instructions like a GPS with no signal.\nEverybody gets a lecture, nobody gets a destination."
     ],
     [
-      "You run a damn masterclass on how to succeed,\nThen skip every exercise you told us to read.",
-      "You talk that big shit, got a lecture on tap,\nYour actions and advice never share the same map.",
-      "Your motivational speech could fill up a hall,\nBut the fucking demonstration? No show at all."
+      "You're the Gordon Ramsay of telling people how to cook up a plan.\nThen you burn a fucking glass of water when it's your turn.",
+      "If hypocrisy had a dad, your motivational speech would be his favorite child.\nThe family business is selling maps to places you've never been.",
+      "You preach discipline with the confidence of a scam pop-up.\nClick 'show results' and the whole fucking page goes blank.",
+      "Your advice says 'grind,' your actions say 'maybe next week.'\nThat's a whole damn podcast sponsored by a contradiction."
     ]
   ],
   "chaos": [
     [
-      "You start with a plan, then freestyle the rest,\nEvery damn decision is a surprise test.",
-      "Plan A went missing, plan B went too,\nNow you're winging the shit that you said you'd do.",
-      "You call it spontaneous, I call it a twist,\nYou threw the damn roadmap straight off the list."
+      "Your backup plan needs a backup plan and a fucking apology.\nEven the plot twist is confused about what genre this is.",
+      "You read instructions like a menu: pick whatever sounds fun.\nThen blame the recipe when you serve a plate of disaster.",
+      "Your workflow is a shopping cart with one busted wheel.\nIt makes a hell of a noise and refuses to go straight."
     ],
     [
-      "Your plan has plot holes, your backup has cracks,\nYou launched six damn projects and forgot the tracks.",
-      "You make a wild choice, then act all surprised,\nLike the fucking consequences weren't advertised.",
-      "Your workflow's a circus with no damn script,\nYou changed every rule before the first page flipped."
+      "Your decision-making process is a dumpster fire with a launch trailer.\nEvery new plan is just the old bullshit wearing a fake mustache.",
+      "You freestyle your way through tasks like a GPS possessed by a clown.\nThe destination is straight ahead and you somehow drove the plot underground.",
+      "You make questionable decisions like it's a fucking loyalty program.\nTen bad choices and the eleventh disaster is free.",
+      "Your plan A fucked off, plan B never showed, plan C is a typo.\nAt this point the instruction manual deserves a spin-off."
     ]
   ],
   "tabs": [
     [
-      "You opened ten tabs just to answer one thing,\nNow your damn browser looks like a paperclip ring.",
-      "You bookmark the shit that you'll never review,\nYour browser's a library that nobody goes through.",
-      "A quick little search turned into a stack,\nThe original fucking question ain't coming back."
+      "You open tabs like each one is a substitute for finishing something.\nYour browser is a fucking trophy cabinet for unfinished thoughts.",
+      "You researched one question and opened twenty answers.\nThat's not a workflow; that's a digital junk drawer with Wi-Fi.",
+      "Your bookmarks are basically a cemetery for 'I'll read this later.'\nRest in peace, every useful link you never fucking clicked."
     ],
     [
-      "Your tabs have tabs, your bookmarks have heirs,\nYour damn browser needs a map and three flights of stairs.",
-      "You opened so much shit the titles disappeared,\nNow closing one tab is the outcome you feared.",
-      "You call it research, but your question got buried,\nAll that fucking clicking and the answer never surfaced."
+      "Your browser has thirty tabs and not a single conclusion.\nThat's a digital landfill with a search bar and a fucking illusion.",
+      "You opened so much shit your tab bar needs subtitles.\nThe original question is now an unsolved historical mystery.",
+      "Your tabs breed like fictional rabbits in a software demo.\nEvery answer produces three more questions and zero fucking progress.",
+      "Your browser is a whole-ass library where nobody reads.\nThe only thing you're researching is how to dodge your needs."
     ]
   ],
   "snack": [
     [
-      "You start a task, then head for a bite,\nThe snack break's the only damn thing you got right.",
-      "Your work's still a trailer, your break's a whole show,\nAll that damn preparation and nowhere to go.",
-      "You schedule a task, then a trip for a treat,\nYour damn break has a plan that your work can't beat."
+      "You take a snack break before the task has even loaded.\nThe chips got opened; the fucking document didn't.",
+      "Your break has a better plot than your project.\nThe kitchen gets a sequel while the work gets canceled.",
+      "Your snack trip has a departure time, itinerary and return policy.\nThe task itself is still waiting for a goddamn hello."
     ],
     [
-      "Your snack break's got a damn franchise deal,\nYour actual work's still waiting for the opening reel.",
-      "You set up a workspace, then open a pack,\nThe project said hello and you never came back.",
-      "The break got a sequel, the task got dropped,\nYour fucking timetable started and immediately stopped."
+      "You started work, took a break, then took a break from the break.\nThat's a fucking buffet of excuses with productivity as a side dish.",
+      "Your snack break is a full-length movie and the task is a deleted scene.\nEven the credits have more structure than your routine.",
+      "Your project is gathering dust while the kitchen gets a standing ovation.\nYou turned a fucking packet of chips into a full-day occupation.",
+      "If your breaks were a franchise, they'd have a fictional father of the year.\nEvery little excuse gets nurtured while the task disappears."
     ]
   ],
   "alarm": [
     [
-      "Your alarm says get up, you say not quite,\nThe damn snooze button wins every fight.",
-      "Five more minutes, then five more again,\nYou make the fucking clock repeat till ten.",
-      "You set twelve alarms like a backup plan,\nThen negotiate with every damn one you can."
+      "Your alarm is a suggestion box that you keep punching.\nFive more minutes is apparently your entire morning strategy.",
+      "You set six alarms and ignore all six.\nThat's not a wake-up routine; that's a fucking ringtone collection.",
+      "You negotiate with the snooze button like it owes you a favor.\nThe clock has one job and you've turned it into a courtroom drama."
     ],
     [
-      "Your snooze button's doing a full-time shift,\nYou set the fucking time then pretend it's a glitch.",
-      "The alarm's on round eight, you're still in debate,\nYou could've got up instead of bargaining with the date.",
-      "Your morning got remixed, replayed and delayed,\nYou made a whole damn concert from the alarms you made."
+      "You set an alarm, hit snooze, and act betrayed by time.\nThe fucking clock did exactly what you told it to do.",
+      "Your morning has more reboots than a shitty superhero franchise.\nSame damn alarm, same damn excuse, different timestamp.",
+      "If the snooze button had a mother, she'd tell it to stop enabling this shit.\nYou've turned a five-minute feature into a full-time career.",
+      "Your wake-up strategy is a hostage negotiation with a digital clock.\nThe only thing getting released is another fucking alarm."
     ]
   ],
   "plan": [
     [
-      "You plan how to plan, then plan it again,\nAll that fucking strategy and no idea when.",
-      "Your roadmap's a novel, your action's a tweet,\nYou've got a damn blueprint for moving two feet.",
-      "You schedule the schedule and polish the chart,\nThen leave the whole damn thing at ready to start."
+      "You plan the launch, then plan the announcement of the launch.\nThe actual project is a missing-person poster in the fucking slideshow.",
+      "Your roadmap is a gorgeous map to a place you've never bothered to visit.\nAt least the bullshit has excellent graphic design.",
+      "You spend an hour organizing a five-minute task.\nThat's like building a fucking runway for a paper airplane."
     ],
     [
-      "You built a fucking launch plan to launch a plan,\nAll those fancy slides and the project never ran.",
-      "Your roadmap goes global, your progress stays put,\nYou drew a damn highway and never moved a foot.",
-      "You talk milestones, timelines, every detail known,\nThen leave the fucking start button sitting there alone."
+      "Your strategy has a strategy, your timeline has a timeline.\nThe actual work is a blank fucking document with a fancy filename.",
+      "You built a roadmap so elaborate it needs its own roadmap.\nCongratulations, you invented procrastination with corporate branding.",
+      "Your project has a launch trailer, a logo, and a fictional fan club.\nOpen the actual file and it's a whole-ass bowl of nothing.",
+      "If bullshit had a family tree, your planning phase would be its founding father.\nEvery branch is another excuse not to start the fucking task."
     ]
   ]
 };
@@ -153,12 +165,11 @@ export const battleCombos:{tags:[Tag,Tag];lines:[string[],string[]]}[]=[
     ],
     "lines": [
       [
-        "Your checklist says start, your excuses say wait,\nYou wrote the damn instructions for arriving late.",
-        "You write down the tasks then postpone every date,\nYour fucking checklist and delay went on a second date."
+        "Your to-do list and procrastination are a perfect couple.\nOne makes promises and the other tells them to fuck off."
       ],
       [
-        "Your to-do list and delay are a damn power team,\nOne writes the bullshit, one cancels the dream.",
-        "You wrote a fucking manifesto for getting shit done,\nThen rescheduled the launch before task number one."
+        "Your checklist is the mother of excuses, your delay is the father.\nTheir fictional kid is called 'Tomorrow' and that bastard never shows up.",
+        "Your planner wrote a whole fucking obituary for work you never started.\nCause of cancellation: 'I'll do it later,' repeated until the deadline departed."
       ]
     ]
   },
@@ -169,10 +180,10 @@ export const battleCombos:{tags:[Tag,Tag];lines:[string[],string[]]}[]=[
     ],
     "lines": [
       [
-        "You grind at three, then snooze till ten,\nYour damn clock wants a refund again."
+        "You grind at three and snooze at eight.\nYour damn schedule is a self-inflicted plot twist."
       ],
       [
-        "You start at three and snooze through the day,\nYour fucking schedule just fired itself anyway."
+        "Your night shift and snooze button are co-conspirators.\nOne wastes the evening, the other flushes the fucking morning down the toilet."
       ]
     ]
   },
@@ -183,10 +194,10 @@ export const battleCombos:{tags:[Tag,Tag];lines:[string[],string[]]}[]=[
     ],
     "lines": [
       [
-        "You open twelve tabs to decide what is best,\nThen open a damn thirteenth to review the rest."
+        "You opened twenty tabs to decide which answer to trust.\nYour research went so far up its own ass it found another question."
       ],
       [
-        "You overthink the search, then search what you think,\nYour fucking browser needs a lifeboat before you sink."
+        "Your overthinking and tab addiction made a fucking infinity loop.\nEvery time you approach an answer, you open another escape hatch."
       ]
     ]
   },
@@ -197,10 +208,10 @@ export const battleCombos:{tags:[Tag,Tag];lines:[string[],string[]]}[]=[
     ],
     "lines": [
       [
-        "You preach get it done, then say not today,\nYour damn advice and your actions went separate ways."
+        "You tell everyone to get started while your own work sits there.\nYour motivational speech is a commercial for a product that doesn't exist."
       ],
       [
-        "You yell discipline while your own work sits still,\nAll that fucking wisdom and no follow-through skill."
+        "Your advice is the fictional dad of your procrastination.\nIt keeps saying it's proud of progress that never fucking happened."
       ]
     ]
   },
@@ -211,35 +222,83 @@ export const battleCombos:{tags:[Tag,Tag];lines:[string[],string[]]}[]=[
     ],
     "lines": [
       [
-        "You schedule a break and scroll past the date,\nYour damn calendar never stood a chance against the bait."
+        "You planned a five-minute break and scrolled for an hour.\nYour calendar got its ass kicked by a recommendation algorithm."
       ],
       [
-        "You made a fucking schedule, then scrolled it away,\nThe only plan you executed was wasting the day."
+        "Your schedule was a beautiful piece of fiction until autoplay took a shit on it.\nThe only milestone you reached was the bottom of a comment section."
+      ]
+    ]
+  },
+  {
+    "tags": [
+      "snack",
+      "delay"
+    ],
+    "lines": [
+      [
+        "You keep moving the task to make room for a snack break.\nYour schedule is a menu with a fucking homework section."
+      ],
+      [
+        "Your work is on life support while the break gets a deluxe sequel.\nThe entire damn plot is you opening a packet instead of a document."
+      ]
+    ]
+  },
+  {
+    "tags": [
+      "chaos",
+      "plan"
+    ],
+    "lines": [
+      [
+        "You made a roadmap and then ignored every turn.\nEven the GPS wants its fucking voice back."
+      ],
+      [
+        "Your planning and chaos got married in a fictional sitcom.\nEvery episode is a new disaster and the project never makes an appearance."
+      ]
+    ]
+  },
+  {
+    "tags": [
+      "done",
+      "think"
+    ],
+    "lines": [
+      [
+        "You finished the work and then spent an hour wondering if you finished it correctly.\nYou turned a victory lap into a fucking roundabout."
+      ],
+      [
+        "Your task is done, but your review of the review isn't.\nEven the completed checkbox wants you to leave it the fuck alone."
       ]
     ]
   }
 ];
 export const battleIntros:[string[],string[]]=[
   [
-    "Mic check. Let's cut the crap.",
-    "No filter. Here's the track.",
-    "Beat drops. Excuses stop."
+    "Mic check. Let's skip the bullshit.",
+    "No filter. No mercy. Here's the evidence.",
+    "Welcome to the roast. The excuses aren't getting a guest pass.",
+    "Here comes the punchline. Your habits wrote the setup."
   ],
   [
-    "Fuck the excuses. Here's the diss.",
-    "No mercy. No bullshit. Mic on.",
-    "Turn the beat up. This shit's overdue."
+    "No mercy. This shit practically wrote itself.",
+    "Welcome to the comment section from hell. Your habits are trending.",
+    "Mic on. Bullshit detector just exploded.",
+    "This isn't a pep talk. It's a fucking blooper reel.",
+    "The roast starts now. Your excuses can wait their turn."
   ]
 ];
 export const battleOutros:[string[],string[]]=[
   [
-    "That's your routine on wax. Now fix the damn facts.",
-    "Mic down. Go finish what you started.",
-    "End of the track. Get your damn time back."
+    "Mic drop. The habits are the joke; the comeback is yours.",
+    "That's a wrap. Go make the punchline outdated.",
+    "End of the track. Your excuses can take the rest of the day off.",
+    "Now go do the damn thing before it gets a sequel."
   ],
   [
-    "Mic drop. Now go get your shit together.",
-    "That's a fucking wrap. Make the next verse better.",
-    "Beat cuts. No encore for that bullshit."
+    "Mic drop. Even the blooper reel needs a fucking break.",
+    "That's the fucking roast. Now give the sequel a better script.",
+    "The beat's over. Go make the next roast harder to write.",
+    "End credits. The bullshit department has been closed for renovations.",
+    "That's a wrap. The excuses can go straight in the fucking bin."
   ]
 ];
